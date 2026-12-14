@@ -1,48 +1,18 @@
 # Hi, I'm Ragul Varadharajan 👋
 
-MSc Business Analytics student at the University of Birmingham.
+I'm an MSc Business Analytics student at the University of Birmingham with a BBA in Data Science and AI. I enjoy using data to solve business problems, and I'm looking for Business Analyst opportunities.
 
-I recently completed my BBA in Business Administration with a specialization in Data Science & Artificial Intelligence. I'm passionate about business analytics, data visualization, and using data to solve real-world business problems.
+## 🛠️ Toolkit (still building)
+- **Programming:** Python, SQL, R
+- **Visualisation:** Power BI, Tableau
+- **Statistics and data mining:** SPSS, Minitab, Orange
+- **Other:** Microsoft Excel
 
-## 🎯 Currently Learning
+## 📂 Featured Projects
+- [Indian Airline Delay Analytics](https://github.com/ragul-varadharajan/Indian-airline-delay-analytics): SQL, Python and Power BI
+- [Brompton Digitalisation Case Study](https://github.com/ragul-varadharajan/Brompton-Digitalisation-Case-Study): Excel analysis and recommendation
+- [Fast Fashion Market Entry](https://github.com/ragul-varadharajan/Fast-Fashion-Market-Entry-Case-Study): strategy case study
 
-- SQL
-- Python
-- Power BI
-- Machine Learning
-- Data Visualization
-
-## 📂 Projects
-
-Building my analytics portfolio through practical case studies and data-driven projects focused on real-world business problems.
-
-## 🛠️ Tools & Technologies I'm currently learning
-
-- SQL
-- Python
-- Power BI
-- SPSS
-- MiniTab
-- Orange
-- Microsoft Excel
-
-
-## 📫 Connect with Me
-
-- LinkedIn: www.linkedin.com/in/ragul-varadharajan
-- Email: ragul04v@gmail.com
-
-<!--
-**ragul-varadharajan/ragul-varadharajan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect
+- [LinkedIn](https://www.linkedin.com/in/ragul-varadharajan/)
+- [Email](mailto:ragul04v@gmail.com)
