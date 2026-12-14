@@ -9,9 +9,9 @@ I'm an MSc Business Analytics student at the University of Birmingham with a BBA
 - **Other:** Microsoft Excel
 
 ## 📂 Featured Projects
-- [Indian Airline Delay Analytics](https://github.com/ragul-varadharajan/Indian-airline-delay-analytics): SQL, Python and Power BI
 - [Brompton Digitalisation Case Study](https://github.com/ragul-varadharajan/Brompton-Digitalisation-Case-Study): Excel analysis and recommendation
 - [Fast Fashion Market Entry](https://github.com/ragul-varadharajan/Fast-Fashion-Market-Entry-Case-Study): strategy case study
+- [Luxury Intercity Bus Profitability](https://github.com/ragul-varadharajan/Luxury-intercity-bus-profitability-case-study): unit economics and pricing
 
 ## 📫 Connect
 - [LinkedIn](https://www.linkedin.com/in/ragul-varadharajan/)
