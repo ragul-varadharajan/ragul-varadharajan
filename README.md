@@ -21,8 +21,11 @@ Building my analytics portfolio through practical case studies and data-driven p
 - SQL
 - Python
 - Power BI
+- SPSS
+- MiniTab
+- Orange
 - Microsoft Excel
-- R 
+
 
 ## 📫 Connect with Me
 
