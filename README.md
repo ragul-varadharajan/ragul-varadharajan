@@ -27,7 +27,7 @@ Building my analytics portfolio through practical case studies and data-driven p
 ## 📫 Connect with Me
 
 - LinkedIn: www.linkedin.com/in/ragul-varadharajan
-- Email: ragul04v@gmail.com##
+- Email: ragul04v@gmail.com
 
 <!--
 **ragul-varadharajan/ragul-varadharajan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
