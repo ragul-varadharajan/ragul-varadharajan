@@ -11,6 +11,7 @@ I'm an MSc Business Analytics student at the University of Birmingham with a BBA
 ## 📂 Featured Projects
 
 **Data analytics**
+- [Road Crashes in Great Britain](https://github.com/ragul-varadharajan/uk-road-crash-analysis): what makes a crash deadly, from 513,801 crashes between 2021 and 2025 (SQL, Python, Power BI)
 - [NHS A&E Waiting Times](https://github.com/ragul-varadharajan/nhs-ae-waiting-times): patients seen within 4 hours fell from 93% in 2015 to 75% in 2026 (SQL, Python, Power BI)
 - [Indian Airline Delays](https://github.com/ragul-varadharajan/Indian-airline-delay-analytics): IndiGo averaged 82.7% on time and SpiceJet 35.5%, and most delays were knock-on (SQL, Python, Power BI)
 - [Ferrari's Title Drought](https://github.com/ragul-varadharajan/Ferrari-title-drought): what separates Ferrari from the champions since 2009, from qualifying pace to reliability (SQL, Python, Power BI)
